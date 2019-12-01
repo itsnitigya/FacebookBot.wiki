@@ -1,8 +1,66 @@
 Lets understand the default flutter code.
 
-This is the import statement , where we import all the packages necessary for our flutter application.
+# Import statements
+This is where we import all the packages necessary for our flutter application.
 
 ```
 import 'package:flutter/material.dart';
 ```
 
+# Root Widget
+
+This is root widget of your application , **Title** property of the home page is being set as _Flutter Demo_ and under **Theme** we have color scheme as blue.
+```
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter Demo',
+      theme: ThemeData(   
+        primarySwatch: Colors.blue,
+      ),
+      home: MyHomePage(title: 'Flutter Demo Home Page'),
+    );
+  }
+}
+```
+
+# Home page 
+This is the ** Homepage** that will contain buttons and the counter in the application.
+
+Here 
+
+class MyHomePage extends StatefulWidget {
+  MyHomePage({Key key, this.title}) : super(key: key);
+  final String title;
+  @override
+  _MyHomePageState createState() => _MyHomePageState();
+}
+
+Lets look at different components on the homepage and see what they are doing.
+
+**Button**
+
+The onPressed property will call the function which will increment our counter , and we add an icon on the button , by giving the icon to the child.
+
+```
+floatingActionButton: FloatingActionButton(
+        onPressed: _incrementCounter,
+        tooltip: 'Increment',
+        child: Icon(Icons.add),
+      ),
+```
+
+This function will increment the counter and SetState will update the the value of the counter , so that our application will reflect the changes.
+
+```
+int _counter = 0;
+
+  void _incrementCounter() {
+    setState(() {
+      _counter++;
+    });
+  }
+```
+
+We encourage you guys to play around with the code , make some changes and see what happens.
