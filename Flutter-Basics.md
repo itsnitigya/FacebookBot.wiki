@@ -29,7 +29,7 @@ class MyApp extends StatelessWidget {
 # Home page 
 This is the **Homepage** that will contain the body and other widgets in our application.
 
-Here MyHomepage is a statefulWidget , which means the State of the homepage can be changed at anytime during the lifetime of our application, here we change the state when we click the button and increase the counter. 
+Here MyHomepage is a **statefulWidget** , which means the State of the homepage can be changed at anytime during the lifetime of our application, here we change the state when we click the button and increase the counter. 
 
 ```
 class MyHomePage extends StatefulWidget {
