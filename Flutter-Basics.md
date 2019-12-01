@@ -9,7 +9,7 @@ import 'package:flutter/material.dart';
 
 # Root Widget
 
-This is root widget of your application , **Title** property of the home page is being set as _Flutter Demo_ and under **Theme** we have color scheme as blue.
+This is root widget of your application , **Title** property of the home page is being set as _Flutter Demo Home Page_ and under **Theme** we have color scheme as _blue_.
 ```
 class MyApp extends StatelessWidget {
   @override
