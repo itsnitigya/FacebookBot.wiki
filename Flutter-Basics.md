@@ -37,11 +37,9 @@ class MyHomePage extends StatefulWidget {
   _MyHomePageState createState() => _MyHomePageState();
 }
 
-Lets look at different components on the homepage and see what they are doing.
+Lets look at different **components** on the homepage and see what they are doing.
 
-**Button**
-
-The onPressed property will call the function which will increment our counter , and we add an icon on the button , by giving the icon to the child.
+The **onPressed** property will call the function which will increment our counter , and we add an icon on the button , by giving the icon to the child.
 
 ```
 floatingActionButton: FloatingActionButton(
@@ -51,7 +49,7 @@ floatingActionButton: FloatingActionButton(
       ),
 ```
 
-This function will increment the counter and SetState will update the the value of the counter , so that our application will reflect the changes.
+This function will increment the counter and **SetState** will update the the value of the counter , so that our application will reflect the changes.
 
 ```
 int _counter = 0;
@@ -63,4 +61,17 @@ int _counter = 0;
   }
 ```
 
+We will use the **Text Widget** to display the value of the counter , that will be updated everytime we click the button.
+
+```
+children: <Widget>[
+            Text(
+              'You have pushed the button this many times:',
+            ),
+            Text(
+              '$_counter',
+              style: Theme.of(context).textTheme.display1,
+            ),
+          ],
+```
 We encourage you guys to play around with the code , make some changes and see what happens.
