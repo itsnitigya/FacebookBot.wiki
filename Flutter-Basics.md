@@ -10,6 +10,7 @@ import 'package:flutter/material.dart';
 # Root Widget
 
 This is root widget of your application , **Title** property of the home page is being set as _Flutter Demo Home Page_ and under **Theme** we have color scheme as _blue_.
+
 ```
 class MyApp extends StatelessWidget {
   @override
@@ -30,12 +31,14 @@ This is the **Homepage** that will contain the body and other widgets in our app
 
 Here Homepage is a statefulWidget , which means the State of the homepage can be changed at anytime during the lifetime of our application, here we change the state when we click the button and increase the counter. 
 
+```
 class MyHomePage extends StatefulWidget {
   MyHomePage({Key key, this.title}) : super(key: key);
   final String title;
   @override
   _MyHomePageState createState() => _MyHomePageState();
 }
+```
 
 Lets look at different **components** on the homepage and see what they are doing.
 
