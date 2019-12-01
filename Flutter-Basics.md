@@ -26,9 +26,9 @@ class MyApp extends StatelessWidget {
 ```
 
 # Home page 
-This is the **Homepage** that will contain buttons and the counter in the application.
+This is the **Homepage** that will contain the body and other widgets in our application.
 
-Here 
+Here Homepage is a statefulWidget , which means the State of the homepage can be changed at anytime during the lifetime of our application, here we change the state when we click the button and increase the counter. 
 
 class MyHomePage extends StatefulWidget {
   MyHomePage({Key key, this.title}) : super(key: key);
