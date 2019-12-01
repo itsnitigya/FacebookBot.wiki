@@ -1,4 +1,4 @@
-Lets understand the default flutter code.
+Let's understand the default flutter code.
 
 # Import statements
 This is where we import all the packages necessary for our flutter application.
