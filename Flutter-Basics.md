@@ -26,7 +26,7 @@ class MyApp extends StatelessWidget {
 ```
 
 # Home page 
-This is the ** Homepage** that will contain buttons and the counter in the application.
+This is the **Homepage** that will contain buttons and the counter in the application.
 
 Here 
 
