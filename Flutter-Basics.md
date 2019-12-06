@@ -88,3 +88,15 @@ children: <Widget>[
 We encourage you guys to play around with the code , make some changes and see what happens.
 
 Check out this [tutorial](https://www.youtube.com/watch?v=MNMtc7Bas-s) to learn more.
+
+# Sources to refer to:
+
+## Flutter Widget Catalog:
+Provides all the details about widgets available for UI development. It can be referred [here](https://flutter.dev/docs/development/ui/widgets).
+
+## Cookbook:
+This [cookbook](https://flutter.dev/docs/cookbook) contains recipes that demonstrate how to solve common problems while writing Flutter apps. Each recipe is self-contained and can be used as a reference to help you build up an application.
+
+## Videos:
+- Flutter Channel: https://www.youtube.com/channel/UCwXdFgeE9KYzlDdR7TG9cMw/about
+- Tutorial by Smartherd: https://www.youtube.com/playlist?list=PLlxmoA0rQ-Lw6tAs2fGFuXGP13-dWdKsB
