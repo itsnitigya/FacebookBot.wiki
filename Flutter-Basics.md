@@ -87,4 +87,4 @@ children: <Widget>[
 ```
 We encourage you guys to play around with the code , make some changes and see what happens.
 
-Check out this [tutorial](https://youtu.be/qavEFwuRxTs) to learn more.
+Check out this [tutorial](https://www.youtube.com/watch?v=MNMtc7Bas-s) to learn more.
