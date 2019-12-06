@@ -9,7 +9,7 @@ import 'package:flutter/material.dart';
 
 # Main
 
-This is just starting point of our application , here we are calling our root widget , this is just like int main() in C
+This is just starting point of our application , here we are calling our root widget , this is just like int main() in C or public static void main() in Java
 
 ```
 void main() => runApp(MyApp());
